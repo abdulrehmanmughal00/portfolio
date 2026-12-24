@@ -1,7 +1,6 @@
 import Header from "@/components/layout/Header";
 import Hero from "@/components/sections/Hero";
 import Intro from "@/components/sections/Intro";
-import Marquee from "@/components/sections/Marquee";
 import Services from "@/components/sections/Services";
 import Work from "@/components/sections/Work";
 import Manifesto from "@/components/sections/Manifesto";
@@ -19,7 +18,6 @@ export default function Home() {
         <main>
           <Hero />
           <Intro />
-          <Marquee />
           <Services />
           <Work />
           <Manifesto />

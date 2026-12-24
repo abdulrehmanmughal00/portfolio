@@ -4,32 +4,32 @@ const projects = [
   {
     id: "01",
     name: "M-Apparel Store",
-    type: "Next.js · TypeScript · E-commerce",
+    technologies: ["JavaScript", "TypeScript", "Next.js", "CSS"],
     cls: "project-amber",
-    word: "M-APPAREL",
     image: "/images/e-com-web.png",
     detail:
       "A modern e-commerce application built with Next.js, TypeScript and CSS, featuring a responsive layout and modern shopping experience.",
+    liveUrl: "https://m-apparel-eight.vercel.app/",
   },
   {
     id: "02",
     name: "Modenify – E-commerce Store",
-    type: "Shopify · Liquid · CSS",
+    technologies: ["Shopify", "Liquid", "CSS"],
     cls: "project-blue",
-    word: "MODENIFY",
     image: "/images/modenify.png",
     detail:
       "A modern Shopify e-commerce store featuring a clean design, product collections, responsive layouts, and a seamless shopping experience.",
+    liveUrl: "https://modenify.com/",
   },
   {
     id: "03",
     name: "Bankly – Banking Application",
-    type: "Next.js · Node.js · Express · MongoDB",
+    technologies: ["Next.js", "TypeScript", "Node.js", "Express.js", "MongoDB"],
     cls: "project-cream",
-    word: "BANKLY",
     image: "/images/bank-ly.png",
     detail:
       "A full-stack banking application featuring secure authentication, account management, balance tracking, transaction history, and fund transfers with MongoDB transactions and ledger-based accounting.",
+    liveUrl: "https://bank-ly.vercel.app/",
   },
 ];
 
@@ -43,9 +43,9 @@ export default function Work() {
 
       <div className="work-heading reveal">
         <h2>
-          Work in
+          Selected
           <br />
-          <em>progress.</em>
+          <em>Projects.</em>
         </h2>
 
         <a href="#contact" className="underlined-link">
@@ -66,22 +66,9 @@ export default function Work() {
               />
 
               <div className="project-art-grid" />
-              <div className="project-shape shape-a" />
-              <div className="project-shape shape-b" />
-
-              <div className="project-word">{p.word}</div>
-
               <span className="project-stamp">
                 ABDUL REHMAN / PROJECT {p.id}
               </span>
-
-              <a
-                className="project-open"
-                href="#contact"
-                aria-label={`Ask about ${p.name}`}
-              >
-                <ArrowUpRight size={18} />
-              </a>
             </div>
 
             <div className="project-meta">
@@ -89,10 +76,22 @@ export default function Work() {
                 <span>{p.id} / PROJECT</span>
                 <h3>{p.name}</h3>
                 <p className="project-detail">{p.detail}</p>
+                <div className="project-tags">
+                  {p.technologies.map((technology) => (
+                    <span key={technology}>{technology}</span>
+                  ))}
+                </div>
               </div>
-
-              <p>{p.type}</p>
             </div>
+            <a
+              className="project-live"
+              href={p.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open live demo for ${p.name}`}
+            >
+              Live Demo <ArrowUpRight size={16} />
+            </a>
           </article>
         ))}
       </div>

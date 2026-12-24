@@ -1,13 +1,7 @@
-
 "use client";
 
 import Image from "next/image";
-import {
-  ArrowDown,
-  ArrowRight,
-  Code2,
-  Database,
-} from "lucide-react";
+import { ArrowDown, ArrowRight, Github, Linkedin } from "lucide-react";
 import HeroScene from "@/components/three/HeroScene";
 
 export default function Hero() {
@@ -17,46 +11,53 @@ export default function Hero() {
         <div className="hero-content">
           <div className="hero-kicker">
             <span className="pulse-dot" />
-            AVAILABLE FOR FREELANCE PROJECTS
+            FULL STACK DEVELOPER
             <span className="kicker-line" />
           </div>
 
           <h1 className="hero-title">
             Building
             <br />
-            the <em>backend.</em>
+            the <em>full stack.</em>
             <br />
             Powering ideas.
           </h1>
 
           <p className="hero-copy">
-            I&apos;m Abdul Rehman, a Full Stack Developer focused on
-            building secure APIs, authentication systems and reliable
-            database-driven applications.
+            I&apos;m Abdul Rehman, a Full Stack Developer focused on building
+            modern web applications, secure APIs, authentication systems and
+            reliable database-driven solutions.
           </p>
 
           <div className="hero-actions">
             <a href="#work" className="button button-light">
-              Explore my work <ArrowRight size={17} />
+              Explore My Work <ArrowRight size={17} />
             </a>
 
             <a href="#contact" className="text-link">
-              Let&apos;s connect <ArrowDown size={14} />
+              Let&apos;s Connect <ArrowDown size={14} />
             </a>
           </div>
 
           <div className="hero-socials">
-            <span className="social-mark">
-              <Code2 size={17} />
-            </span>
-
-            <span className="social-mark">
-              <Database size={17} />
-            </span>
-
-            <span>
-              PAKISTAN · AVAILABLE FOR REMOTE WORK
-            </span>
+            <a
+              href="https://github.com/abdulrehmanmughal00"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Abdul Rehman on GitHub"
+            >
+              <Github size={17} aria-hidden="true" />
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/abdul-rehman-mughal-135992457/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Abdul Rehman on LinkedIn"
+            >
+              <Linkedin size={17} aria-hidden="true" />
+              <span>LinkedIn</span>
+            </a>
           </div>
         </div>
 
@@ -100,8 +101,6 @@ export default function Hero() {
             <span>Ideas into working products.</span>
             <span className="caption-line" />
           </div>
-
-         
         </div>
       </div>
 

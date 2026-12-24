@@ -65,27 +65,12 @@ const skills = [
   { name: "Postman", icon: Send, category: "Tools" },
 ];
 
-const skillLevels = [
-  { name: "JavaScript", level: "Core language", percentage: 90 },
-  { name: "TypeScript", level: "Application development", percentage: 85 },
-  { name: "Node.js", level: "Backend development", percentage: 85 },
-  { name: "Express.js", level: "API development", percentage: 85 },
-  { name: "NestJS", level: "Backend framework", percentage: 75 },
-  { name: "MongoDB", level: "Database development", percentage: 85 },
-  {
-    name: "REST API Development",
-    level: "Backend architecture",
-    percentage: 90,
-  },
-  { name: "React & Next.js", level: "Frontend development", percentage: 90 },
-];
-
 export default function Services() {
   return (
     <section className="services section-pad" id="skills">
       <div className="section-label reveal">
         <span>02 / SKILLS & EXPERTISE</span>
-        <span>BACKEND FIRST · FULL STACK DELIVERY</span>
+        <span>FULL STACK · SCALABLE DELIVERY</span>
       </div>
 
       <div className="services-heading reveal">
@@ -157,29 +142,6 @@ export default function Services() {
           })}
         </div>
 
-        <div className="skill-levels">
-          <div className="skills-heading">
-            <span>CORE DEVELOPMENT AREAS</span>
-            <p>Backend focused · Full stack capable</p>
-          </div>
-
-          <div className="skill-level-grid">
-            {skillLevels.map((skill) => (
-              <div className="skill-level" key={skill.name}>
-                <div className="skill-level-top">
-                  <span>{skill.name}</span>
-                  <small>{skill.percentage}%</small>
-                </div>
-
-                <p>{skill.level}</p>
-
-                <div className="skill-level-line">
-                  <span style={{ width: `${skill.percentage}%` }} />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );

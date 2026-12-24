@@ -50,7 +50,6 @@ export default function MotionProvider({ children }: { children: React.ReactNode
         gsap.to(".manifesto-ring", { rotation: 125, scale: 1.12, ease: "none", scrollTrigger: { trigger: ".manifesto", start: "top bottom", end: "bottom top", scrub: 1.4 } });
         gsap.to(".hero-orbit.orbit-one", { rotation: 38, scale: 1.1, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
         gsap.to(".hero-orbit.orbit-two", { rotation: -30, xPercent: 4, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1.4 } });
-        gsap.to(".marquee-track", { xPercent: -18, ease: "none", scrollTrigger: { trigger: ".marquee", start: "top bottom", end: "bottom top", scrub: 1 } });
         gsap.to(".floating-coordinate", { y: -22, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
 
         if (!compact) {

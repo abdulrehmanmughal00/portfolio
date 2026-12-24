@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Abdul Rehman | Full Stack Developer",
-  description: "Abdul Rehman is a Full Stack Developer focused on Node.js, Express.js, NestJS, MongoDB, REST APIs and secure backend systems.",
+  description: "Abdul Rehman is a Full Stack Developer building modern web applications, secure APIs, authentication systems and reliable database-driven solutions.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
