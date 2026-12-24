@@ -8,24 +8,28 @@ import Contact from "@/components/sections/Contact";
 import Footer from "@/components/layout/Footer";
 import MotionProvider from "@/components/motion/MotionProvider";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
+import PortfolioIntro from "@/components/intro/PortfolioIntro";
 
 export default function Home() {
   return (
-    <MotionProvider>
-      <div className="site-shell">
-        <div className="grain" />
-        <Header />
-        <main>
-          <Hero />
-          <Intro />
-          <Services />
-          <Work />
-          <Manifesto />
-          <Contact />
-        </main>
-        <Footer />
-        <WhatsAppButton />
-      </div>
-    </MotionProvider>
+    <>
+      <PortfolioIntro />
+      <MotionProvider>
+        <div className="site-shell">
+          <div className="grain" />
+          <Header />
+          <main>
+            <Hero />
+            <Intro />
+            <Services />
+            <Work />
+            <Manifesto />
+            <Contact />
+          </main>
+          <Footer />
+          <WhatsAppButton />
+        </div>
+      </MotionProvider>
+    </>
   );
 }
