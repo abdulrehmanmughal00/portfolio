@@ -1827,3 +1827,40 @@ button {
     transition: none;
   }
 }
+
+/* PROJECT IMAGES */
+
+.project-art {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.project-image {
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+  transition: transform 0.7s ease;
+}
+
+.project-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgba(8, 8, 7, 0.8),
+    rgba(8, 8, 7, 0.08) 65%
+  );
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.06);
+}
+
+.project-art-grid,
+.project-shape,
+.project-word {
+  pointer-events: none;
+}
